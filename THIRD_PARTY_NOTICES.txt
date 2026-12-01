@@ -1,0 +1,6 @@
+wikipedia_demo.png is a screenshot of the Wikipedia contributors' "Artificial intelligence" article:
+https://en.wikipedia.org/wiki/Artificial_intelligence
+
+The article text is available under the Creative Commons Attribution-ShareAlike 4.0
+International license: https://creativecommons.org/licenses/by-sa/4.0/
+Article history: https://en.wikipedia.org/w/index.php?title=Artificial_intelligence&action=history
